@@ -205,7 +205,7 @@ body {
 }
 
 .page-intro {
-  @apply font-sans text-[18px] text-moss;
+  @apply font-sans text-[18px] text-moss mt-2;
 }
 
 .form {

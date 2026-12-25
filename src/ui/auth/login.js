@@ -19,10 +19,11 @@ document.querySelector("#app").innerHTML = `
         <input type="email" class="input" id="email" name="email" placeholder="Enter your email" required />
         <label for="password">Password:</label>
         <input type="password" class="input" id="password" name="password" placeholder="Enter your password" required />
+        <p class="password-reset"><a href="${ROOT}auth/reset">Forgot your password?</a></p>
         <button type="submit" class="btn-primary">Login →</button>
       </form>
       <div class="auth-switch">
-  <p class="agreement">Forgot your password? <a href="${ROOT}auth/reset">Reset it here</a></p>
+  
   <span>New to Koke? <a href="${ROOT}auth/signup">Create an account</a></span>
 </div>
     </div>

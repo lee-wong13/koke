@@ -110,6 +110,23 @@ body {
   @apply text-moss;
 }
 
+.account-menu {
+  @apply relative;
+}
+
+.account-dropdown {
+  @apply hidden absolute right-0 top-full z-10 min-w-40 bg-cream border border-sage shadow-md;
+}
+
+.account-menu:hover .account-dropdown,
+.account-menu:focus-within .account-dropdown {
+  @apply block rounded-md;
+}
+
+.account-dropdown a {
+  @apply block px-4 py-2 text-ink text-[16px] whitespace-nowrap border-b border-sage;
+}
+
 .cart-link,
 .account-link {
   @apply text-ink font-medium text-[16px] inline-flex items-center gap-[8px];
@@ -163,4 +180,88 @@ body {
 
 .footer-bottom .policy {
   @apply sm:justify-self-end;
+}
+
+/* ============== Account signup ============= */
+
+.auth-page {
+  @apply max-w-7xl mx-auto grid gap-8 px-6 py-12 md:grid-cols-2;
+}
+
+.auth-photo {
+  @apply w-full h-full object-cover rounded-card;
+}
+
+.auth-content {
+  @apply flex flex-col gap-4;
+}
+
+.page-label {
+  @apply text-label uppercase;
+}
+
+.page-title {
+  @apply text-section;
+}
+
+.page-intro {
+  @apply font-sans text-[18px] text-moss;
+}
+
+.form {
+  @apply flex flex-col gap-4;
+}
+
+.form-row {
+  @apply grid gap-4 sm:grid-cols-2;
+}
+
+label {
+  @apply font-sans font-semibold text-[15px] text-ink;
+}
+
+.field {
+  @apply flex flex-col gap-1;
+}
+
+.input {
+  @apply w-full border border-lichen bg-cream px-3 py-2 rounded-md;
+}
+
+.input:focus-visible {
+  @apply outline-2 outline-offset-0 outline-moss;
+}
+
+::placeholder {
+  @apply text-moss;
+}
+
+.form-help,
+.form-message,
+.auth-switch {
+  @apply text-sm text-moss font-sans;
+}
+
+.auth-switch {
+  @apply mt-0;
+}
+
+.agreement {
+  @apply text-xs text-moss font-sans mb-2;
+}
+
+.auth-switch span {
+  @apply text-ink font-sans font-semibold;
+}
+
+.auth-switch span a:hover {
+  @apply text-moss;
+}
+
+.btn-primary {
+  @apply bg-moss text-sage text-[16px] rounded-xl px-4 py-2 cursor-pointer disabled:opacity-40 disabled:cursor-wait w-[169px];
+}
+
+.btn-primary:hover {
+  @apply bg-sage text-moss transition-colors duration-200;
 }

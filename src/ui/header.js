@@ -11,7 +11,13 @@ export function renderHeader() {
                     <a href="#">Field notes</a>
                 </nav>    
                 <div class="header-actions">
-                    <a href="#" class="account-link">Account</a>
+                    <div class="account-menu">
+                        <a href="#" class="account-link">Account</a>
+                        <nav class="account-dropdown" aria-label="Account">
+                            <a href="${ROOT}pages/auth/signup.html">Become a member</a>
+                            <a href="${ROOT}pages/auth/login.html">Log in</a>
+                        </nav>
+                    </div>
                     <a href="${ROOT}pages/cart" class="cart-link"><img src="${ROOT}Shopping%20bag.png" alt="Cart"> Basket (0)</a>
                 </div>
             </div>

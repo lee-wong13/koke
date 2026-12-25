@@ -1,5 +1,5 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
 
 @theme {
   /* Colours */
@@ -266,10 +266,80 @@ label {
   @apply text-moss;
 }
 
-.btn-primary {
-  @apply bg-moss text-sage text-[16px] font-semibold rounded-xl px-4 py-2 cursor-pointer disabled:opacity-40 disabled:cursor-wait w-[169px];
-}
-
 .btn-primary:hover {
   @apply bg-sage text-moss transition-colors duration-200;
+}
+
+/* ============== Buttons ============= */
+
+.btn-primary {
+  @apply bg-moss text-sage text-[16px] font-semibold rounded-[20px] px-4 py-2 cursor-pointer disabled:opacity-40 disabled:cursor-wait w-[169px];
+}
+
+.btn-secondary {
+  @apply bg-cream text-ink text-[16px] font-semibold rounded-[20px] px-4 py-2 cursor-pointer border-1 border-ink disabled:opacity-40 disabled:cursor-wait w-[169px];
+}
+
+.btn-secondary:hover {
+  @apply bg-moss text-cream transition-colors duration-200 border-2 border-moss;
+}
+
+/* ============== Hero section ============= */
+
+.hero-section {
+  @apply mx-auto grid grid-cols-1 items-center gap-x-8 gap-y-8 px-gutter pt-10 pb-6 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1fr)] border-b border-bark;
+}
+
+.hero-content {
+  @apply flex flex-col items-start gap-4 text-left;
+}
+
+.hero-intro,
+.tea-shelf-intro {
+  @apply text-bark font-semibold text-[14px] uppercase tracking-[0.16em];
+}
+
+.hero-title {
+  @apply text-[clamp(2.75rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.04em] font-bold text-ink;
+}
+
+.hero-description,
+.tea-shelf-description {
+  @apply max-w-[25rem] text-[16px] text-ink;
+}
+
+.hero-actions {
+  @apply flex flex-wrap gap-4 mt-4;
+}
+
+.hero-section img {
+  @apply w-full h-auto rounded-card;
+}
+
+.hero-decor {
+  @apply flex justify-between gap-4 md:col-span-2;
+}
+
+.hero-decor-text {
+  @apply text-bark font-semibold text-[10px] uppercase tracking-[0.16em];
+}
+
+.hero-decor-subtext {
+  @apply text-bark font-semibold text-[10px] uppercase tracking-[0.16em] text-right;
+}
+
+.tea-shelf {
+  @apply mx-auto grid grid-cols-1 gap-x-8 gap-y-8 px-gutter py-10 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1fr)] border-b border-lichen;
+}
+
+.tea-shelf-content {
+  @apply flex flex-col md:col-span-2 md:flex-row md:justify-between md:items-center gap-4;
+}
+
+.tea-shelf-title {
+  @apply text-[52px] leading-[1.1] tracking-[-0.02em] font-bold text-ink mt-4 mb-4;
+}
+
+.tea-shelf-content button {
+  @apply self-end mt-4 md:mt-0;
 }

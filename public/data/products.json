@@ -1,0 +1,196 @@
+[
+  {
+    "id": "morning-matcha",
+    "name": "Morning matcha",
+    "category": "tea",
+    "price": 289,
+    "size": "30 g",
+    "tastes": ["Creamy", "Sweet"],
+    "description": "Soft and rounded with very little bitterness. Drink it whisked with water.",
+    "image": "images/products/morning-matcha.jpg",
+    "brew": {
+      "grams": 2,
+      "water": 70,
+      "temperature": 80,
+      "step": "Whisk",
+      "seconds": 20
+    }
+  },
+  {
+    "id": "kitchen-matcha",
+    "name": "Kitchen matcha",
+    "category": "tea",
+    "price": 169,
+    "size": "50 g",
+    "tastes": ["Grassy"],
+    "description": "Bolder and brisker, so it holds its own in milk, cakes and ice cream.",
+    "image": "images/products/kitchen-matcha.jpg",
+    "brew": {
+      "grams": 2,
+      "water": 70,
+      "temperature": 80,
+      "step": "Whisk",
+      "seconds": 20
+    }
+  },
+  {
+    "id": "gyokuro",
+    "name": "Gyokuro",
+    "category": "tea",
+    "price": 329,
+    "size": "50 g",
+    "tastes": ["Savoury", "Sweet"],
+    "description": "Shaded like matcha but left whole. Brewed cool, it is thick and brothy.",
+    "image": "images/products/gyokuro.jpg",
+    "brew": {
+      "grams": 4,
+      "water": 60,
+      "temperature": 55,
+      "step": "Steep",
+      "seconds": 120
+    }
+  },
+  {
+    "id": "sencha",
+    "name": "Sencha",
+    "category": "tea",
+    "price": 149,
+    "size": "80 g",
+    "tastes": ["Grassy"],
+    "description": "Fresh and bright with a clean, dry finish. An easy one for every day.",
+    "image": "images/products/sencha.jpg",
+    "brew": {
+      "grams": 3,
+      "water": 120,
+      "temperature": 75,
+      "step": "Steep",
+      "seconds": 60
+    }
+  },
+  {
+    "id": "genmaicha",
+    "name": "Genmaicha",
+    "category": "tea",
+    "price": 129,
+    "size": "80 g",
+    "tastes": ["Nutty", "Savoury"],
+    "description": "Green tea with toasted rice. Warm, popcorn-like and good with food.",
+    "image": "images/products/genmaicha.jpg",
+    "brew": {
+      "grams": 3,
+      "water": 150,
+      "temperature": 85,
+      "step": "Steep",
+      "seconds": 45
+    }
+  },
+  {
+    "id": "hojicha",
+    "name": "Hojicha",
+    "category": "tea",
+    "price": 139,
+    "size": "80 g",
+    "tastes": ["Nutty", "Sweet"],
+    "description": "Roasted until brown, with notes of caramel. Lower in caffeine than most.",
+    "image": "images/products/hojicha.jpg",
+    "brew": {
+      "grams": 3,
+      "water": 150,
+      "temperature": 95,
+      "step": "Steep",
+      "seconds": 30
+    }
+  },
+  {
+    "id": "moss-bowl",
+    "name": "Moss bowl",
+    "category": "teaware",
+    "price": 449,
+    "size": "12 cm, 400 ml",
+    "description": "Wide enough to whisk in, with a sage glaze that runs a little differently on each one.",
+    "image": "images/products/moss-bowl.jpg"
+  },
+  {
+    "id": "bamboo-whisk",
+    "name": "Bamboo whisk",
+    "category": "teaware",
+    "price": 249,
+    "size": "80 tines",
+    "description": "Split from one piece of bamboo. Rinse it in warm water, never with soap.",
+    "image": "images/products/bamboo-whisk.jpg"
+  },
+  {
+    "id": "whisk-stand",
+    "name": "Whisk stand",
+    "category": "teaware",
+    "price": 119,
+    "size": "Ceramic, 7 cm",
+    "description": "Keeps the tines in shape while the whisk dries. Whisk not included.",
+    "image": "images/products/whisk-stand.jpg"
+  },
+  {
+    "id": "bamboo-scoop",
+    "name": "Bamboo scoop",
+    "category": "teaware",
+    "price": 89,
+    "size": "18 cm",
+    "description": "One rounded scoop is about a gram, so two make a bowl.",
+    "image": "images/products/bamboo-scoop.jpg"
+  },
+  {
+    "id": "fine-sifter",
+    "name": "Fine sifter",
+    "category": "teaware",
+    "price": 129,
+    "size": "8 cm, steel",
+    "description": "Takes out the lumps before you whisk, which is most of the secret to good foam.",
+    "image": "images/products/fine-sifter.jpg"
+  },
+  {
+    "id": "side-handle-pot",
+    "name": "Side-handle pot",
+    "category": "teaware",
+    "price": 549,
+    "size": "300 ml",
+    "description": "A clay pot with a built-in strainer, made for pouring slowly with one hand.",
+    "image": "images/products/side-handle-pot.jpg"
+  },
+  {
+    "id": "two-cups",
+    "name": "Two cups",
+    "category": "teaware",
+    "price": 299,
+    "size": "2 × 150 ml",
+    "description": "One light and one dark, sized for small pours and second rounds.",
+    "image": "images/products/two-cups.jpg"
+  },
+  {
+    "id": "wave-tin",
+    "name": "Wave tin",
+    "category": "teaware",
+    "price": 149,
+    "size": "Holds 100 g",
+    "description": "A tight inner lid keeps light and air away from your leaves.",
+    "image": "images/products/wave-tin.jpg"
+  },
+  {
+    "id": "first-bowl-set",
+    "name": "First bowl set",
+    "category": "set",
+    "price": 949,
+    "size": "4 pieces",
+    "description": "Everything for your first bowl: Morning matcha, Moss bowl, Bamboo whisk and Bamboo scoop.",
+    "image": "images/products/first-bowl-set.jpg",
+    "includes": ["morning-matcha", "moss-bowl", "bamboo-whisk", "bamboo-scoop"]
+  },
+  {
+    "id": "four-leaf-tasting",
+    "name": "Four-leaf tasting",
+    "category": "set",
+    "price": 199,
+    "size": "4 × 15 g",
+    "description": "Small pouches of Gyokuro, Sencha, Genmaicha and Hojicha, to find the one you like.",
+    "image": "images/products/four-leaf-tasting.jpg",
+    "includes": ["gyokuro", "sencha", "genmaicha", "hojicha"]
+  }
+]
